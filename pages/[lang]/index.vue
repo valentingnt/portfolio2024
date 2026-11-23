@@ -181,26 +181,29 @@ useHead(() => meta.value)
       justify-content: center;
       @include page-transition($page-transition-button-delay);
 
+      // A plain link with an arrow, in the same voice as the list links: no pill,
+      // border or offset shadow
       .button {
         @extend %text-body;
         color: var(--color-primary);
-        font-weight: var(--font-weight-medium);
         margin-top: 40px;
         display: flex;
         align-items: center;
         justify-content: center;
         gap: 8px;
-        border-radius: 60px;
-        border: 1px solid var(--color-primary);
+        padding: 0;
+        border: none;
         background: transparent;
-        box-shadow: 1px 1px 0px 0px var(--color-primary);
-        padding: 8px 16px;
         cursor: pointer;
-        transition: transform cubic-bezier(0.22, 1, 0.36, 1) 0.2s,
-          box-shadow cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+
+        // Only the label is underlined, not the file size
+        > .SplitText {
+          text-decoration: underline;
+          text-underline-offset: 2px;
+        }
 
         .icon {
-          transition: filter 0.3s;
+          transition: transform cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
         }
 
         .pdfSize {
@@ -211,15 +214,9 @@ useHead(() => meta.value)
         }
 
         @media (hover: hover) {
-          &:hover {
-            transform: translate(-2px, -2px);
-            box-shadow: 3px 3px 0px 0px var(--color-primary);
+          &:hover .icon {
+            transform: translateY(2px);
           }
-        }
-
-        &:active {
-          transform: translate(0, 0);
-          box-shadow: 0px 0px 0px 0px var(--color-primary);
         }
       }
     }
