@@ -36,9 +36,8 @@ function isItemObject(item: string | AboutSectionItem): item is AboutSectionItem
           </a>
           <UiSplitText v-else :text="item.title" />
 
-          <span v-if="item.subtitle" class="link-subtitle">
-            <UiSplitText :text="item.subtitle" />
-          </span>
+          <!-- Not split: handwritten, and the ripple is for Paper Mono only -->
+          <span v-if="item.subtitle" class="link-subtitle">{{ item.subtitle }}</span>
 
           <NuxtImg
             v-if="item.badge"
