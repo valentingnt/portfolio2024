@@ -71,6 +71,10 @@
         ]
       },
       {
+        "title": "Side project:",
+        "content": "Did We Do is an iPhone app for the recurring chores you share at home. Each task is a question (“Plants watered?”) that goes back to “No” on its own when it's due again. With shared lists, history, reminders and widgets, it syncs through iCloud: no server, no subscription. Built in SwiftUI, coming soon to the App Store."
+      },
+      {
         "title": "My toolkit:",
         "content": [
           "Modern JavaScript frameworks & libraries",
@@ -200,6 +204,10 @@
             "href": "https://derniercri.io/clients/iad"
           }
         ]
+      },
+      {
+        "title": "Projet perso :",
+        "content": "Did We Do est une app iPhone pour les tâches récurrentes qu'on partage à la maison. Chaque tâche est une question (« Plantes arrosées ? ») qui repasse à « Non » toute seule quand c'est à refaire. Listes partagées, historique, rappels, widgets, le tout synchronisé par iCloud : pas de serveur, pas d'abonnement. Développée en SwiftUI, bientôt sur l'App Store."
       },
       {
         "title": "Ma boîte à outils :",
