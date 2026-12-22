@@ -1,10 +1,29 @@
-import type { AboutPageContent } from './about'
-
-export type DidWeDoPageContent = Pick<AboutPageContent, 'header' | 'sections'> & {
+export type DidWeDoPageContent = {
   meta: {
     title: string
     description: string
   }
+  title: string
+  tagline: string
+  contact: {
+    title: string
+    text: string
+    email: string
+  }
+  privacy: {
+    title: string
+    updated: string
+    summary: {
+      title: string
+      items: string[]
+      note: string
+    }
+    topics: {
+      title: string
+      text: string
+    }[]
+  }
+  credits: string
 }
 
 export type DidWeDoMultiLangContent = {

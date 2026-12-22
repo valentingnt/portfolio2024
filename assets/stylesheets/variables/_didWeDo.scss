@@ -1,0 +1,32 @@
+// Palette of the Did We Do iPhone app (Shared/Theme.swift and the iOS grouped
+// list greys), for pages/[lang]/did-we-do.vue only.
+.DidWeDoPage,
+body:has(.DidWeDoPage) {
+  --dwd-background: #F2F1F6;
+  --dwd-card: #FFFFFF;
+  --dwd-text: #000000;
+  --dwd-text-secondary: #6A6A6F;
+  --dwd-title-next: #8E8E93;
+  --dwd-separator: #E4E4E8;
+  --dwd-accent: #7A2F42;
+  --dwd-on-accent: #FFFFFF;
+  // Wine for text and links; the app turns it white in dark, where wine is unreadable
+  --dwd-ink: #7A2F42;
+  --dwd-panel: #7A2F42;
+}
+
+[data-theme="dark"] .DidWeDoPage,
+[data-theme="dark"] body:has(.DidWeDoPage) {
+  --dwd-background: #000000;
+  --dwd-card: #1C1C1E;
+  --dwd-text: #FFFFFF;
+  --dwd-text-secondary: #98989F;
+  --dwd-title-next: #6C6C70;
+  --dwd-separator: #38383A;
+  --dwd-ink: #FFFFFF;
+  --dwd-panel: #1E0B11;
+}
+
+body:has(.DidWeDoPage) {
+  background-color: var(--dwd-background);
+}

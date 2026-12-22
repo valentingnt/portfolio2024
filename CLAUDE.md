@@ -28,7 +28,7 @@ There are no tests. Verify changes with `pnpm lint`, `pnpm typecheck` and `pnpm 
 | `app.vue`                 | Root: boots analytics, renders `<DuckFeet>` + `<NuxtPage>`                                                     |
 | `pages/index.vue`         | `/` → 302 redirect to `/fr` or `/en` based on `lang` cookie                                                    |
 | `pages/[lang]/index.vue`  | The single content page. Validates lang is `fr`/`en`                                                           |
-| `pages/[lang]/did-we-do.vue` | Contact and privacy policy of the Did We Do iPhone app (App Store URLs). Same policy text as in the app: change both together |
+| `pages/[lang]/did-we-do.vue` | Contact and privacy policy of the Did We Do iPhone app (App Store URLs). Styled like the app, not like the portfolio: own palette in `variables/_didWeDo.scss`, no ducks (`ducks: false` page meta), own icon. Same policy text as in the app: change both together |
 | `error.vue`               | 404/error page, bilingual via `lang` cookie                                                                    |
 | `components/`             | Auto-imported Vue components (see naming rules below)                                                          |
 | `components/ui/`          | Generic UI: `Marquee`, `Tag`, `Toast`, `SplitText` — used as `<UiMarquee>`, `<UiTag>`, `<UiToast>`, `<UiSplitText>` |
