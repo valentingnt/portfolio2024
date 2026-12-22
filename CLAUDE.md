@@ -4,7 +4,7 @@ Guidance for Claude Code when working in this repository.
 
 ## What this project is
 
-Personal portfolio site of Valentin Genest (valentingenest.fr). A **single-page, bilingual (FR/EN) Nuxt 4 app** deployed on Vercel. There is only one real page (the "about" page) plus an error page. The site is SSR'd and the `/fr` and `/en` routes are prerendered at build time.
+Personal portfolio site of Valentin Genest (valentingenest.fr). A **single-page, bilingual (FR/EN) Nuxt 4 app** deployed on Vercel. There is one main page (the "about" page), a small page for the Did We Do app (`/fr/did-we-do`, `/en/did-we-do`) and an error page. The site is SSR'd and all these routes are prerendered at build time.
 
 Stack: **Nuxt 4 + Vue 3 + TypeScript + SCSS**. Package manager is **pnpm** (`pnpm-lock.yaml` + the `packageManager` field — never use npm or yarn). No test suite exists. Analytics via Google Analytics (gtag) + Vercel Analytics/Speed Insights.
 
@@ -28,6 +28,7 @@ There are no tests. Verify changes with `pnpm lint`, `pnpm typecheck` and `pnpm 
 | `app.vue`                 | Root: boots analytics, renders `<DuckFeet>` + `<NuxtPage>`                                                     |
 | `pages/index.vue`         | `/` → 302 redirect to `/fr` or `/en` based on `lang` cookie                                                    |
 | `pages/[lang]/index.vue`  | The single content page. Validates lang is `fr`/`en`                                                           |
+| `pages/[lang]/did-we-do.vue` | Contact and privacy policy of the Did We Do iPhone app (App Store URLs). Same policy text as in the app: change both together |
 | `error.vue`               | 404/error page, bilingual via `lang` cookie                                                                    |
 | `components/`             | Auto-imported Vue components (see naming rules below)                                                          |
 | `components/ui/`          | Generic UI: `Marquee`, `Tag`, `Toast`, `SplitText` — used as `<UiMarquee>`, `<UiTag>`, `<UiToast>`, `<UiSplitText>` |
@@ -35,6 +36,7 @@ There are no tests. Verify changes with `pnpm lint`, `pnpm typecheck` and `pnpm 
 | `components/DuckFeet.vue` | Large canvas animation: duck footprints wandering the viewport (see below)                                     |
 | `composables/`            | Auto-imported composables (`useTheme`, `useLanguage`, `watchScroll`, …)                                        |
 | `content/about.json`      | ALL page text (FR + EN). Edit this to change page copy                                                         |
+| `content/didWeDo.json`    | Text of the Did We Do page (FR + EN)                                                                           |
 | `content/skills.json`     | Skills marquee items (FR + EN)                                                                                 |
 | `types/`                  | TypeScript types for content JSON, SEO, analytics                                                              |
 | `utils/math.ts`           | Auto-imported helpers: `clamp`, `parseMarkdown`, `escapeHtml`, `splitChars`, `copyToClipboard`                 |
@@ -116,4 +118,4 @@ A ~1000-line canvas simulation of duck footprints (wander/flee/idle behaviors, s
 - The image and fonts preloaded in `nuxt.config.ts` head must stay in sync with what the page actually uses (`/img/moi.webp`, Paper Mono variable + Familjen Grotesk 600).
 - The CV PDFs in `public/` are referenced by exact filename in `pages/[lang]/index.vue` (`handleResumeDownload`), and the displayed file sizes are hardcoded there — update both if the PDFs change.
 - `sitemap.xml` and `robots.txt` are static files in `public/`; update the sitemap manually if routes change.
-- Prerendered routes are listed in `nitro.prerender.routes` in `nuxt.config.ts` (`/fr`, `/en`) — add new routes there if any are ever created.
+- Prerendered routes are listed in `nitro.prerender.routes` in `nuxt.config.ts` (`/fr`, `/en` and the two `did-we-do` pages) — add new routes there if any are ever created.

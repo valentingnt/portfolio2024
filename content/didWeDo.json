@@ -1,0 +1,82 @@
+{
+  "en": {
+    "meta": {
+      "title": "Did We Do: contact and privacy",
+      "description": "Contact the maker of Did We Do, the iPhone app for sharing household chores, and read its privacy policy."
+    },
+    "header": {
+      "title": "Did We Do",
+      "subtitle": "Household chores, shared"
+    },
+    "sections": [
+      {
+        "title": "Contact:",
+        "content": "A question, an idea, a problem with the app? Write to me at [contact@valentingenest.fr](mailto:contact@valentingenest.fr?subject=Did%20We%20Do). Did We Do is an iPhone app by [Valentin Genest](https://valentingenest.fr/en). The app itself is in French."
+      },
+      {
+        "title": "Privacy policy:",
+        "content": "Did We Do has no account, no server, no ads and no analytics. I never receive or see any of your data. This policy covers the app, not this website. Last updated: December 22, 2026."
+      },
+      {
+        "title": "What the app stores:",
+        "content": "Your tasks and their descriptions, your pages, the history (who checked a task, and when) and the first name you enter. Everything is kept on your iPhone."
+      },
+      {
+        "title": "iCloud:",
+        "content": "If you are signed in to iCloud, this data is also saved in your private iCloud space, so it can be synced and shared. Apple hosts it under its own [privacy policy](https://www.apple.com/legal/privacy/)."
+      },
+      {
+        "title": "Household sharing:",
+        "content": "The people you invite can see and edit the household's tasks, pages, history and first names. Nobody else has access. You can stop sharing at any time in the settings."
+      },
+      {
+        "title": "Notifications:",
+        "content": "Reminders are scheduled by your iPhone itself. They never go through a server of mine."
+      },
+      {
+        "title": "Deleting your data:",
+        "content": "Delete a task or a page in the app and it disappears from iCloud too. To delete everything: remove the app, then its data in Settings › your name › iCloud › Storage."
+      }
+    ]
+  },
+  "fr": {
+    "meta": {
+      "title": "Did We Do : contact et confidentialité",
+      "description": "Écrire à l'auteur de Did We Do, l'app iPhone pour partager les tâches du foyer, et lire sa politique de confidentialité."
+    },
+    "header": {
+      "title": "Did We Do",
+      "subtitle": "Les tâches du foyer, partagées"
+    },
+    "sections": [
+      {
+        "title": "Contact :",
+        "content": "Une question, une idée, un souci avec l'app ? Écris-moi à [contact@valentingenest.fr](mailto:contact@valentingenest.fr?subject=Did%20We%20Do). Did We Do est une app iPhone de [Valentin Genest](https://valentingenest.fr/fr)."
+      },
+      {
+        "title": "Politique de confidentialité :",
+        "content": "Did We Do n'a ni compte, ni serveur, ni publicité, ni mesure d'audience. Je ne reçois et ne vois aucune de tes données. Cette politique concerne l'app, pas ce site. Dernière mise à jour : 22 décembre 2026."
+      },
+      {
+        "title": "Ce que l'app enregistre :",
+        "content": "Tes tâches et leurs descriptions, tes pages, l'historique (qui a coché, et quand) et le prénom que tu donnes. Tout est gardé sur ton iPhone."
+      },
+      {
+        "title": "iCloud :",
+        "content": "Si tu es connecté à iCloud, ces données sont aussi enregistrées dans ton espace iCloud privé, pour être synchronisées et partagées. Apple les héberge selon sa propre [politique de confidentialité](https://www.apple.com/fr/legal/privacy/)."
+      },
+      {
+        "title": "Partage du foyer :",
+        "content": "Les personnes que tu invites voient et modifient les tâches, les pages, l'historique et les prénoms du foyer. Personne d'autre n'y a accès. Tu peux arrêter le partage à tout moment dans les réglages."
+      },
+      {
+        "title": "Notifications :",
+        "content": "Les rappels sont programmés par ton iPhone lui-même. Ils ne passent par aucun serveur à moi."
+      },
+      {
+        "title": "Effacer tes données :",
+        "content": "Supprime une tâche ou une page dans l'app, elle disparaît aussi d'iCloud. Pour tout effacer : supprime l'app, puis ses données dans Réglages › ton nom › iCloud › Stockage."
+      }
+    ]
+  }
+}

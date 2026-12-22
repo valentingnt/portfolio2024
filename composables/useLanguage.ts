@@ -19,7 +19,8 @@ export function useLanguage(baseLang?: string): Language {
 
     lang.value = value
     // Go through the router so route.params.lang stays in sync with the URL
-    navigateTo(`/${value}`, { replace: true })
+    // and only swap the language segment, to stay on the current page
+    navigateTo(route.path.replace(/^\/[^/]+/, `/${value}`), { replace: true })
   }
 
   watch(

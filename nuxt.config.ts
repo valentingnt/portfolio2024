@@ -88,7 +88,12 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      routes: ["/fr", "/en"],
+      routes: ["/fr", "/en", "/fr/did-we-do", "/en/did-we-do"],
     },
+  },
+
+  routeRules: {
+    // Short address, easier to type; the app is in French
+    "/did-we-do": { redirect: "/fr/did-we-do" },
   },
 })
