@@ -96,6 +96,9 @@ $badge-hide-below: $column-max-width + 2 * ($badge-min-size + $badge-gap + $badg
 
   .list {
     text-align: left;
+    // Safari's `pretty` (inherited from the page) evens out every line of a
+    // block, which breaks short bullets early on phones: fill lines instead.
+    text-wrap: wrap;
 
     .list-item {
       list-style: '• ' inside;
